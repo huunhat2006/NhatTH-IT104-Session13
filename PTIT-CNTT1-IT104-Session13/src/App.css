@@ -1,0 +1,31 @@
+#root {
+  max-width: 1280px;
+  margin: 0 ;
+}
+
+.baitap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 1630px;
+  height: 3000px;
+  align-items: start;
+  background-color: white;
+  color: black;
+}
+
+.bai1,
+.bai2,
+.bai3,
+.bai4,
+.bai5,
+.bai6,
+.bai7, 
+.bai8 {
+  background-color: white;
+  border: 1px solid red;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+}
